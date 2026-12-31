@@ -1,5 +1,5 @@
 star_k's config
 
-Last update: 10 Sep 2026
+Last update: 31 Dec 2026
 
-Adding mods pack I use later
+some vscripts are there for singleplayer testing, speedrunning, debug stuff
